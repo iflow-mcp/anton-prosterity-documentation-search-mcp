@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "documentation-search-enhanced"
+name = "iflow-mcp_anton-prosterity-documentation-search-enhanced"
 version = "1.9.0"
 description = "Enhanced MCP server for searching documentation with OSINT vulnerability scanning, security analysis, and AWS-style deployment"
 readme = "README.md"
@@ -40,7 +40,7 @@ Repository = "https://github.com/anton-prosterity/documentation-search-mcp"
 Issues = "https://github.com/anton-prosterity/documentation-search-mcp/issues"
 
 [project.scripts]
-documentation-search-enhanced = "documentation_search_enhanced.main:main"
+iflow-mcp_anton-prosterity-documentation-search-enhanced = "documentation_search_enhanced.main:main"
 
 [project.optional-dependencies]
 vector = [
